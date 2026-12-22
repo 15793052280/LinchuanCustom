@@ -1,0 +1,23 @@
+
+name: LinchuanCustom
+
+options:
+  bundleIdPrefix: com.linchuan
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  LinchuanCustom:
+    type: application
+    platform: iOS
+    sources:
+      - AppMain.swift
+      - MainMenuView.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.linchuan.custom
+        PRODUCT_NAME: LinchuanCustom
+        INFOPLIST_KEY_CFBundleDisplayName: 凛川定制
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
